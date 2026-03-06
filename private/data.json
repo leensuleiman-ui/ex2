@@ -1,0 +1,81 @@
+{
+  "animals": {
+    "jessy": {
+      "title": "Jessy the Debug Dog",
+      "category": "animals",
+      "real_name": "GOSIG GOLDEN by Ikea",
+      "intro1": "Many programmers know <a href='https://en.wikipedia.org/wiki/Rubber_duck_debugging'>Rubber Duck Debugging</a>. But they do not know the power of Jessy.",
+      "intro2": "Dogs are known as men and women's best friends, making them great at helping debug tough problems in your code."
+    },
+    "livling": {
+      "title": "Livling the Debug Lion",
+      "category": "animals",
+      "real_name": "LEJON LION by Ikea",
+      "intro1": "Livling helps programmers think through difficult problems.",
+      "intro2": "Explaining code to Livling helps reveal hidden bugs and logic errors."
+    },
+    "mickey": {
+      "title": "Mickey the Debug Dog",
+      "category": "animals",
+      "real_name": "GOSIG GOLDEN by Ikea",
+      "intro1": "Many a programmer have heard of <a href='https://en.wikipedia.org/wiki/Rubber_duck_debugging'>Rubber Duck Debugging</a>. But they do not know the invincible power of a Debug Dog.",
+      "intro2": "<a href='https://en.wikipedia.org/wiki/Dog'>Dogs</a> are known in many cultures as men and women's best friends. Most cultures rate these mythical creatures as above average intelligence, making them especially good at helping to debug those tough problems in your code."
+    },
+    "teddy": {
+      "title": "Teddy the Debug Bear",
+      "category": "animals",
+      "real_name": "DJUNGELSKOG BEAR by Ikea",
+      "intro1": "Teddy is a calm and patient debugging companion.",
+      "intro2": "Talking through problems with Teddy often reveals the solution immediately."
+    }
+  },
+  "animal_traits": {
+    "jessy": {
+      "birth": "Born © 2003 in China, found at a garage sale in 2015.",
+      "powers": "Jessy has an incredible ability to spot typos and logic errors. One look from Jessy and the bug becomes obvious.",
+      "stats": "Real name: GOSIG GOLDEN\nPreferred pronouns: She/Her\nSize: 12\" x 16\" x 12\"\nWeight: 2 lbs",
+      "siblings": ["Mickey (Blonde)", "Teddy (Brown)", "Livling (Golden)"]
+    },
+    "livling": {
+      "birth": "Born © 2010 in Sweden, gift from a student in 2018.",
+      "powers": "Livling excels at helping untangle nested loops and complex recursive functions.",
+      "stats": "Real name: LEJON\nPreferred pronouns: She/Her\nSize: 10\" x 14\" x 10\"\nWeight: 1.5 lbs",
+      "siblings": ["Leo (Orange)", "Luna (Golden)", "Lars (White)"]
+    },
+    "mickey": {
+      "birth": "Born © 2001 in China, but found at a rummage sale in Seattle, WA in March of 2012.",
+      "powers": "As Douglas Adams once said \"One is never alone with a rubber duck.\" Mickey, the Debug Dog is a patient listener, able to help you solve your debugging woes. Unlike a rubber duck, Mickey is also soft and cuMickeyly, doubling as a pillow for those occasional times you need to just close your eyes for a 5 minute power nap.",
+      "stats": "Real name: GOSIG GOLDEN\nPreferred pronouns: They/Them\nSize: 12\" x 16\" X 12\"\nWeight: 2 lbs",
+      "siblings": ["Francesca (Dark Purple)", "Bartholomew (Light Green)", "Marcello (Blue)", "Cordelia (Dark Green)", "Guinevere (Gold)"]
+    },
+    "teddy": {
+      "birth": "Born © 2005 in Sweden, acquired from Ikea Tel Aviv in 2015.",
+      "powers": "Teddy has an uncanny ability to spot off-by-one errors and infinite loops. Sitting next to Teddy while debugging will cut your bug-fixing time in half.",
+      "stats": "Real name: DJUNGELSKOG\nPreferred pronouns: He/Him\nSize: 14\" x 18\" x 14\"\nWeight: 3 lbs",
+      "siblings": ["Bella (Polar White)", "Bruno (Dark Brown)", "Benny (Light Tan)"]
+    }
+  },
+  "reviews": {
+    "jessy": [
+      { "text": "Jessy spotted a bug in my algorithm that I had been staring at for 3 hours!", "author": "Tal M, Computer Science Student." },
+      { "text": "I keep Jessy on my desk at all times. My code quality has improved significantly.", "author": "Dana K, Junior Developer." },
+      { "text": "Jessy never judges, never gets impatient. The perfect debugging companion.", "author": "Oren S, Bootcamp Graduate" }
+    ],
+    "livling": [
+      { "text": "Livling helped me finally understand recursion. I just explained my function and the solution became obvious!", "author": "Mia R, Student." },
+      { "text": "Every time I get stuck in a loop, Livling is there to help me find my way out.", "author": "Avi P, Software Engineer." },
+      { "text": "Best investment in my programming career.", "author": "Shira B, Freelance Developer" }
+    ],
+    "mickey": [
+      { "text": "I remember the first time I met Mickey the Debug Dog. Mickey looked so fierce as they stared at the code with me. I slowly explained everything and they listened to my every word. The pauses were uncomfortable, but then I SAW it. I saw the error. Mickey saved me hours of anguish.", "author": "Manesh J, Software Engineer, Imaginarium." },
+      { "text": "Mickey has been an amazing help to me, someone who listens to every problem and is never judgemental.", "author": "Chris L, Programming Club Participant." },
+      { "text": "Mickey is my best friend who has been with me all my childhood, and helped me be a part of something. Thank you Mickey!", "author": "Adam S, Student" },
+      { "text": "Mickey is my guardian angel. I remember the days I was alone and remember him. He always came and helped me convey the fears and pain.", "author": "Noor H, Student" }
+    ],
+    "teddy": [
+      { "text": "Teddy saved my final project! I was stuck for days and after 10 minutes of explaining to Teddy I found the bug.", "author": "Yael K, CS Student." },
+      { "text": "So calm, so patient. Teddy is always there for me.", "author": "Ron S, Junior Developer." },
+      { "text": "I recommend Teddy to every programmer I know.", "author": "Noa B, Software Engineer" }
+    ]
+  }
+}

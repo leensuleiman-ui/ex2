@@ -1,0 +1,287 @@
+/* Section titles */
+.section-title {
+    font-family: 'Rammetto One', cursive;
+    font-size: 2.5vw;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+/*
+Mickey the Debug Dog - Profile Page
+*/
+
+/* Reset and General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Bree Serif', serif;
+    background-image: url('/shared/background.jpg');
+    background-attachment: fixed;
+    background-repeat: repeat;
+}
+
+/* Central Container */
+.container {
+    width: 80%;
+    margin: 3% auto;
+    background-color: white;
+    box-shadow: 0px 10px 10px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Banner */
+.banner {
+    height: 350px;
+    position: relative;
+    overflow: visible;
+}
+
+.banner-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Profile image */
+.profile-wrapper {
+    position: relative;
+    left: 2%;
+}
+
+.profile-image {
+    position: absolute;
+    top: 245px;
+    left: -2%;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 10px solid white;
+    object-fit: cover;
+}
+
+/* Main title */
+.main-title {
+    font-family: 'Rammetto One', cursive;
+    font-size: 3vw;
+    text-align: center;
+    padding-top: 10px;
+    text-shadow: 3px 3px 1px #999999;
+}
+
+/* Content sections */
+.content-section {
+    padding: 2% 5%;
+    display: flex;
+    gap: 20px;
+}
+
+.text-block {
+    flex: 1;
+}
+
+.image-block {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* General images */
+.image-block img {
+    max-height: 600px;
+    max-width: 400px;
+    width: 30vw;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Info section */
+.info-section {
+    flex-direction: row;
+}
+
+.info-section .text-block {
+    display: flex;
+    flex-direction: column;
+}
+
+.info-section .text-block > p {
+    margin-bottom: 15px;
+}
+
+/* Info grid */
+.info-grid {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 30px;
+    row-gap: 25px;
+    margin-top: 20px;
+    align-items: start;
+}
+
+.info-item {
+    display: contents;
+}
+
+.info-item h3 {
+    font-weight: bold;
+    padding-right: 20px;
+    line-height: 1.6;
+}
+
+.info-item p,
+.info-item ul {
+    line-height: 1.6;
+}
+
+.info-item ul {
+    margin-left: 20px;
+}
+
+/* ENDORSEMENT SECTION */
+.endorsement-section {
+    flex-direction: row;
+    background-image: url('/shared/clouds.webp');
+    background-repeat: repeat;
+    position: relative;
+}
+
+/* Text */
+.endorsement-section .text-block {
+    flex: 1;
+    order: 2;
+    z-index: 1;
+}
+
+/* IMAGE BLOCK – CENTERED */
+.endorsement-section .image-block {
+    flex: 1;
+    order: 1;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* DOG IMAGE */
+.endorsement-section .image-block img {
+    position: relative;
+    max-height: none;
+    max-width: none;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    margin-top: 0;
+}
+
+/* Endorsement title */
+.endorsement-section .section-title {
+    font-family: 'Rammetto One', cursive;
+    font-size: 2.5vw;
+    text-align: center;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+/* Endorsement blocks */
+.endorsement {
+    background-color: white;
+    border-left: 10px solid #cccaca;
+    padding: 15px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.endorsement p {
+    line-height: 1.6;
+}
+
+.endorsement-divider {
+    width: 40%;
+    margin: 15px auto;
+    border-top: 1px solid #999999;
+}
+
+.endorser-name {
+    font-style: italic;
+    color: #333333;
+}
+
+/* Friends section */
+.friends-section {
+    flex-direction: column;
+    background-color: white;
+}
+
+.friends-section .text-block {
+    text-align: center;
+}
+
+.friends-section .image-block {
+    padding: 20px;
+}
+
+.friends-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.friends-grid img {
+    width: 200px;
+    height: 300px;
+    padding: 10px;
+    object-fit: cover;
+    background-color: white;
+}
+
+/* Footer */
+.footer {
+    background-color: #5f5b5b;
+    color: black;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Mobile */
+@media screen and (max-width: 768px) {
+    .content-section {
+        flex-direction: column;
+    }
+
+    .info-section {
+        flex-direction: column-reverse;
+    }
+
+    .endorsement-section {
+        flex-direction: column;
+    }
+
+    .info-grid {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .main-title {
+        font-size: 6vw;
+    }
+
+    .section-title {
+        font-size: 5vw;
+    }
+
+    .image-block img {
+        width: 80vw;
+    }
+
+    .profile-image {
+        width: 150px;
+        height: 150px;
+        top: 200px;
+    }
+}

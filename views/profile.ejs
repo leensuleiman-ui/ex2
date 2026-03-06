@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--
+    Student Name: leen suleiman, malak hariri, monya sgaiar
+    GitHub Project: https://github.com/leensuleiman-ui/ex1-mickey-debug-dog
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile</title>
+    <link rel="stylesheet" href="/profile.css">
+    <link href="https://fonts.googleapis.com/css2?family=Rammetto+One&family=Bree+Serif&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main class="container">
+
+        <!-- Banner with profile image -->
+        <header class="banner" style="background-image: url('/<%= id %>/banner.png');">
+            <div class="profile-wrapper">
+                <img src="/<%= id %>/profile.png" alt="<%= animal.animal_name %>" class="profile-image">
+            </div>
+        </header>
+
+        <!-- Main title -->
+        <h1 class="main-title"><%= animal.animal_name %></h1>
+
+        <!-- Info section -->
+        <section class="content-section info-section">
+            <div class="text-block">
+
+                <!-- Description from the animals table -->
+                <p><%= animal.description %></p>
+
+                <!-- Traits grid from the animal_traits table -->
+                <div class="info-grid">
+                    <% traits.forEach(function(trait) { %>
+                        <div class="info-item">
+                            <h3><%= trait.trait_name %></h3>
+                            <p><%= trait.trait_value %></p>
+                        </div>
+                    <% }); %>
+                </div>
+
+            </div>
+
+            <div class="image-block">
+                <img src="/<%= id %>/image1.png" alt="<%= animal.animal_name %> photo 1">
+            </div>
+        </section>
+
+        <!-- Endorsements section -->
+        <section class="content-section endorsement-section">
+            <div class="image-block">
+                <img src="/<%= id %>/image2.png" alt="<%= animal.animal_name %> photo 2">
+            </div>
+
+            <div class="text-block">
+                <h2 class="section-title">ENDORSEMENTS</h2>
+
+                <!-- Reviews from the reviews table -->
+                <% reviews.forEach(function(review) { %>
+                    <div class="endorsement">
+                        <p><%= review.review_text %></p>
+                        <hr class="endorsement-divider">
+                        <p class="endorser-name"><%= review.reviewer %></p>
+                    </div>
+                <% }); %>
+            </div>
+        </section>
+
+        <!-- Friends / Debugging Squad section -->
+        <section class="content-section friends-section">
+            <div class="text-block">
+                <h2 class="section-title">MEET THE WHOLE DEBUGGING SQUAD</h2>
+            </div>
+
+            <div class="image-block friends-grid">
+                <% otherProfiles.forEach(function(profile) { %>
+                    <a href="/profile?id=<%= profile.animal_name %>">
+                        <img src="/<%= profile.animal_name %>/profile.png" alt="<%= profile.animal_name %>">
+                    </a>
+                <% }); %>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <strong>Zefat Academic College</strong>
+        </footer>
+
+    </main>
+</body>
+</html>
